@@ -6,8 +6,8 @@ First steps with various mods with esoteric starting conditions.
     1. Find a hut or craft books (standard recipes in JEI)
     1. If you can't find a hut, obtain diorate for mortar and pestle.
 1. Make crucial herbs
-    1. Wildroot: wheat, potato, poppies
-    1. Terra Moss: grass, spruce leaves, spruce saplings
+    1. Wildroot and terra moss to start
+        * This is enough to make shatter, and wildfire, which are both fueled by wildroot.
     1. Other herbs may be desirable for later
 1. Farm herbs until you have an adequate supply
 1. Make infuser and staff (standard recipes in JEI)
