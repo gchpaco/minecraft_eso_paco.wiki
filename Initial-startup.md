@@ -2,13 +2,23 @@ First steps with various mods with esoteric starting conditions.
 
 # Roots 2
 
-1. Find a circle
-    1. Find a hut or craft books (standard recipes in JEI)
-    1. If you can't find a hut, obtain diorate for mortar and pestle.
-1. Make crucial herbs
-    1. Wildroot and terra moss to start
+1. Initial preparation
+    1. Find a circle
+        * Look for shadows on the ground near pillars of vanilla cobble/mossy cobble
+    1. Obtain books
+        1. Finding a hut saves on mats, but might not be feasible
+        1. Failing that, books are standard JEI recipes
+    1. Craft mortar and pestle (standard JEI recipes)
+        1. This requires diorite
+        1. Not necessary if you found a hut; guaranteed to have a set
+1. Make herbs
+    1. Place key mat (bold item in herb list) on large node in stone circle
+    1. Place remainder on small nodes
+    1. Crops with growth stages must be fully grown
+    1. Magic happens at midnight
+        * Wildroot and terra moss are the most important to start with
         * This is enough to make shatter, and wildfire, which are both fueled by wildroot.
-    1. Other herbs may be desirable for later
+        * Others can be added later if necessary
 1. Farm herbs until you have an adequate supply
 1. Make infuser and staff (standard recipes in JEI)
 1. Craft spells.
@@ -23,14 +33,14 @@ First steps with various mods with esoteric starting conditions.
         * ex wildroot for Shatter
     1. Repeat for additional spell types as needed
 
-## Herbs
-* Wildroot: wheat, potato, poppies
-* Terra Moss: grass, spruce leaves, spruce saplings
-* Moonglow Leaf: white tulip, oak sapling, birch sapling, oak leaves, birch leaves
-* Aubergine Seed: lilac, beetroot, 3x spruce leaves
-* Pereskia Blossom: oxeye daisy, 3x dandelion, peony
+### Herbs
+* Wildroot: **potato**, 2x wheat, 2x poppies
+* Terra Moss: **grass**, 2x spruce leaves, 2x spruce saplings
+* Moonglow Leaf: **white tulip**, oak sapling, birch sapling, oak leaves, birch leaves
+* Aubergine Seed: **beetroot**, lilac, 3x spruce leaves
+* Pereskia Blossom: **oxeye daisy**, 3x dandelion, peony
 
-## Notable roots spells
+### Notable roots spells
 
 ```
 Name(fuel): ingredients
@@ -38,8 +48,9 @@ Name(fuel): ingredients
 ```
 
 * Shatter(wildroot):  azure bluet, bonemeal, flint, terra moss, wildroot
-    * Can mine obsidian, possibly higher mining levels
-    * Can successfully collect hives(!)
+    * Range further than reach but not extreme
+    * Can mine obsidian, ardite, cobalt, possibly anything that can be mined
+    * Can successfully harvest hives(!)
 * Wildfire(wildroot):  orange tulip, orange dye, gunpowder, charcoal, wildroot
     * Flamethrower-esque damage spell.
 * Growth Infusion(terra moss): terra moss, pereskia blossom, spruce sapling, lilac, birch sapling
