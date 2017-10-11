@@ -1,1 +1,1 @@
-Welcome to the minecraft_eso_paco wiki!
+Splash page. Contents TBD.
