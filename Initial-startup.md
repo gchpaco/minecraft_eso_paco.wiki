@@ -15,7 +15,6 @@ First steps with various mods with esoteric starting conditions.
     1. Place key mat (bold item in herb list) on large node in stone circle
     1. Place remainder on small nodes
     1. Crops with growth stages must be fully grown
-    1. Magic happens at midnight
         * Wildroot and terra moss are the most important to start with
         * This is enough to make shatter, and wildfire, which are both fueled by wildroot.
         * Others can be added later if necessary
