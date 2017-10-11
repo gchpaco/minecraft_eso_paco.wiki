@@ -9,6 +9,9 @@
 1. Magneticraft
     * Requires a minimum of iron to start (for the sluice), but nothing else difficult to find
     * Can only process metals at present
+1. Horse Power
+    * No metal requirement to start, does require work-animal (horse, donkey, mule, tortoise)
+        * Hand powered version also available, but doesn't reach 2x.
 1. Extra Utilities 2
     * Requires a small amount of redstone and iron to start, but is gentle about it
         * eso doesn't trust exu2 anymore for ill-remembered reasons
