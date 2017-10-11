@@ -22,5 +22,26 @@
 ### Prevents Spawns
 
 1. Astral Sorcery
+    * Lucerna crystals require attunement array, about halfway through the tech tree
+    * Alternatively there is the cave illuminator which is available much earlier on, but is slow.
 1. Torch Master
+    * Mega torch is expensive, doesn't prevent spawners, but passive.  Like the exu1 magnum torch.
+1. Mob Totems
+    * One of the totem heads prevents spawning, for the cost of gunpowder now and again.  Automatable.
 
+### Crop acceleration (automatic)
+
+1. Astral Sorcery
+    * Aevitas crystals require attunement array.
+    * Aevitas attunement has a perk that will constantly grow things around the player passively.
+1. Botania
+    * Agricarnations require mana, but are relatively easy to make.
+1. Actually Additions
+    * Worms work well only on regular vanilla dirt, although they can be made to work on BoP soils; they hydrate and till the soil automatically and give occasional growth bonuses.
+    * Greenhouse glass buffs crops growith underneath it.
+1. Thermal Cultivation
+    * Phytosoil gives a daytime only growth buff, and is upgradable.  At the maximum tier, it performs slightly better than ActAdd worms during the day.
+1. Rustic
+    * Rustic's fertile soil is automatically hydrated, will accept sugar canes, but does not otherwise give substantial growth buffs.
+1. Reliquary
+    * Lilypad of Fertility is a bit tricky to get sometimes, as it is dependent on slime pearls, but it can be quite effective.
