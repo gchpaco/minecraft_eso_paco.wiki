@@ -19,7 +19,7 @@ First steps with various mods with esoteric starting conditions.
     1. Staff now contains the supplied spell
 1. Prepare powder pouch(s) for fueling spells
     1. Make powder pouch (standard recipe in JEI)
-    1. fill powder pouch with fuel herbs (pouch, pestle, and some number of appropriate herb)
+    1. fill powder pouch with fuel herbs (pouch, pestle, and some number of appropriate herb in a crafting grid)
         * ex wildroot for Shatter
     1. Repeat for additional spell types as needed
 
