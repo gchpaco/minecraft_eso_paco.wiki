@@ -23,6 +23,29 @@ First steps with various mods with esoteric starting conditions.
         * ex wildroot for Shatter
     1. Repeat for additional spell types as needed
 
-## Early roots spells
+## Herbs
+* Wildroot: wheat, potato, poppies
+* Terra Moss: grass, spruce leaves, spruce saplings
+* Moonglow Leaf: white tulip, oak sapling, birch sapling, oak leaves, birch leaves
+* Aubergine Seed: lilac, beetroot, 3x spruce leaves
+* Pereskia Blossom: oxeye daisy, 3x dandelion, peony
 
-* Shatter:  azure bluet, bonemeal, flint, terra moss, wildroot
+## Notable roots spells
+
+```
+Name(fuel): ingredients
+   Notes
+```
+
+* Shatter(wildroot):  azure bluet, bonemeal, flint, terra moss, wildroot
+    * Can mine obsidian, possibly higher mining levels
+    * Can successfully collect hives(!)
+* Wildfire(wildroot):  orange tulip, orange dye, gunpowder, charcoal, wildroot
+    * Flamethrower-esque damage spell.
+* Growth Infusion(terra moss): terra moss, pereskia blossom, spruce sapling, lilac, birch sapling
+    * Single tick of growth per use
+    * Works on ender lily (although still rate limited by calendar)
+* Petal Shell(aubergine seed, moonglow leaf): moonglow leaf, pereskia bulb, peony, pink dye, melon seed
+    * Adds 3-shot ablative defense.
+* Sanctuary(aubergine seed, moonglow leaf): moonglow leaf, wildroot, vines, red tulip, red dye
+    * Blocks incoming projectiles
