@@ -1,5 +1,11 @@
 First steps with various mods with esoteric starting conditions.
 
+### Table of Contents
+1. [Roots](#roots)
+1. [Astral Sorcery](#astralsorcery)
+
+<a name="roots"/>
+
 # Roots 2
 
 1. Initial preparation
@@ -59,6 +65,8 @@ Name(fuel): ingredients
     * Adds 3-shot ablative defense.
 * Sanctuary(aubergine seed, moonglow leaf): moonglow leaf, wildroot, vines, red tulip, red dye
     * Blocks incoming projectiles
+
+<a name="astralsorcery"/>
 
 # Astral Sorcery
 
