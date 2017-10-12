@@ -59,3 +59,19 @@ Name(fuel): ingredients
     * Adds 3-shot ablative defense.
 * Sanctuary(aubergine seed, moonglow leaf): moonglow leaf, wildroot, vines, red tulip, red dye
     * Blocks incoming projectiles
+
+# Astral Sorcery
+
+1. Preparation
+    * Locate a crystal bearing shrine; the large ones with the involved roof structure will have one, as will the ones that are smothered in sand.
+    * Secure 1 coal, 2 crafting tables, 1 ender pearl, 2 aquamarines, and 16 marble.
+1. Resonating wand
+    * Break into the container under the crystal bearing shine, and place one of the crafting tables directly underneath the crystal.  If a faint line connects the crystal to the crafting table, then things are set up right.
+    * Craft the wand in that crafting table, using the pearl, aquamarines, and two marble.
+1. Luminous crafting table
+    * At the crystal bearing shrine, at the crafting table under it, make sooty marble using the coal and 8 marble, then make the luminous crafting table with the remaining marble, one sooty marble, and the crafting table.
+1. In parallel:
+    1. At night while holding the resonating wand, puffs of light will emerge from the ground in some locations.  Underneath those buffs, close to bedrock, is a single rock crystal ore block, which may drop multiple crystals.  You need at least two ore blocks to really proceed, but more is better if they are convenient to find.
+    1. Place the luminous crafting table down and open its GUI.  The meter at the bottom will fill partially—during the day, it will fill hardly at all.  Experiment a bit with other locations, but you don't have the tool to find the good locations yet.
+1. Make a sky wave resonator using the crystal you got from the previous step in the luminous crafting table.  If you can't make it because there isn't enough starlight, starlight will increase as the y level increases.
+1. Holding the sky wave resonator, look around at night for inky black/blue clouds near the ground.  They are somewhat uncommon, you may not have one near you.  These represent locations that will receive increased starlight.
