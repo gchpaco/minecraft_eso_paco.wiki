@@ -67,7 +67,7 @@
 Here 'farm' is understood to mean 'conventional crops'.  Specialized crops like IE hemp, pumpkins, melons, cacti, sugar cane all have specialized solutions as well.
 
 1. Botania
-    * There are a number of Botania builds readily available for making dispensers + drum of the wild into a crop farm.  They're inconvenient in a number of ways, and have an unavoidable tendency to break crops not yet fully grown, but they will work.
+    * There are a number of Botania builds readily available for making dispensers + drum of the wild into a crop farm.  They're inconvenient in a number of ways, and have an unavoidable tendency to break crops not yet fully grown, but they will work.  [Riskable has the standard one, video only.](https://www.youtube.com/watch?v=XiS1bDtiLqM)
 1. Actually Additions
     * The farmer block works reasonably well; it wants a lot of power, it farms a large area (around 9x9) and it wants to be a monoculture.  It was designed first for ActAdd canola, and works well there but is clumsy for smaller farms.
 1. Forestry Multifarms
