@@ -40,7 +40,7 @@
     * Worms work well only on regular vanilla dirt, although they can be made to work on BoP soils; they hydrate and till the soil automatically and give occasional growth bonuses.
     * Greenhouse glass buffs crops growith underneath it.
 1. Thermal Cultivation
-    * Phytosoil gives a daytime only growth buff, and is upgradable.  At the maximum tier, it performs slightly better than ActAdd worms during the day.
+    * Phytosoil gives a daytime only growth buff, and is upgradable.  At the maximum tier, it performs noticably better than ActAdd worms, but only during the day.
 1. Rustic
     * Rustic's fertile soil is automatically hydrated, will accept sugar canes, but does not otherwise give substantial growth buffs.
 1. Reliquary
