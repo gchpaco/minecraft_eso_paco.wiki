@@ -62,7 +62,7 @@ Name(fuel): ingredients
     * Single tick of growth per use
     * Works on ender lily (although still rate limited by calendar)
 * Petal Shell(aubergine seed, moonglow leaf): moonglow leaf, pereskia bulb, peony, pink dye, melon seed
-    * Adds 3-shot ablative defense.
+    * Adds ablative defenses that stack up to three shots; one per cast.  They seem to last indefinitely.
 * Sanctuary(aubergine seed, moonglow leaf): moonglow leaf, wildroot, vines, red tulip, red dye
     * Blocks incoming projectiles
 
