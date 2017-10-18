@@ -76,6 +76,7 @@ Here 'farm' is understood to mean 'conventional crops'.  Specialized crops like 
     * Not a farm in the usual sense; these are both machines that encapsulate a single crop farm.  The TE version requires phytogro as a fertilizer, which can be a nuisance to make; the cloche is arguably too productive and very flexible.
 1. RFTools builder
     * It's fairly straightforward to get a builder to harvest blocks with only the right metadata, and then for another builder to replant.  Clumsy.
+    * Caveat: Requires diamonds (and pretty solid power generation) to get going.
 1. Some sort of horrible mechanical user + integrated dynamics tunnel farm.
     * Same problems with the Botania solution but less scalable.
 
@@ -93,5 +94,6 @@ Lumber here being a tree farm.  Many simple tree farms have serious issues becau
     * There is an augment for the phytogenic insolator that makes it possible to farm trees.  It's not very productive with the basic phytogro fertilizer, and getting more advanced fertilizers is kind of a nuisance, but it will work, with the occasional sapling injection (as the insolator does not yield one sapling of output for one sapling of input 100% of the time).  Regrettably the cloche does not have an analog.
 1. RFTools builder
     * The same properties apply as for crop farms, but the builder is notable because it's one of only a handful tools we have at present that can really handle a large farm with numerous planting locations.  Set the builder to mine logs, set another builder to plant saplings, and it works.  Only supports monocultures.
+    * Similarly, the same caveats regarding requirements (diamonds, power) are still pertinent. 
 1. Mechanical user + lumber axe + some redstone to determine if tree growth has happened.
     * Expensive, and the lumber axe is not 100% with reccomplex trees.  This will work well with Rustic trees, however.
