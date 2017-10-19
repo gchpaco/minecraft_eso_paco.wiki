@@ -7,6 +7,7 @@
 1. [Crop acceleration](#cropacceleration)
 1. [Farm automation](#farmautomation)
 1. [Lumber automation](#lumberautomation)
+1. [Liquid Fuels](#liquidfuel)
 
 <a name="oremultiplication"/>
 
@@ -97,3 +98,20 @@ Lumber here being a tree farm.  Many simple tree farms have serious issues becau
     * Similarly, the same caveats regarding requirements (diamonds, power) are still pertinent. 
 1. Mechanical user + lumber axe + some redstone to determine if tree growth has happened.
     * Expensive, and the lumber axe is not 100% with reccomplex trees.  This will work well with Rustic trees, however.
+
+<a name="liquidfuel"/>
+
+### Liquid Fuel Refinement Chains
+
+1. Thermal Expansion
+    * Resin -> Tree Oil
+    * Crude Oil/Liquefacted Coal -> Naphtha -> Refined Fuel
+1. Immersive Engineering
+    * Creosote
+    * Plant Oil -> Ethanol -> Biodiesel
+1. Forestry
+    * Plant objects/Fruit Juice -> Biomass -> Ethanol
+1. Immersive Petroleum
+    * Crude Oil -> Lubricant/Diesel/Gasoline
+1. Advanced Generators
+    * Solid Fuel -> Syngas
