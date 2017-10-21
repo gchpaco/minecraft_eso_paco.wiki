@@ -1,6 +1,7 @@
 First steps with various mods with esoteric starting conditions.
 
 ### Table of Contents
+1. [Botania](#botania)
 1. [Roots](#roots)
 1. [Astral Sorcery](#astralsorcery)
 
