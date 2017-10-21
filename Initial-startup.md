@@ -14,11 +14,12 @@ First steps with various mods with esoteric starting conditions.
     1. 4 white petals, 2 brown petals, 1 red petal, 1 light grey petal (for a pure daisy and endoflame), any 4 other (for a wand of the forest, petal apothecary and 1 mana spreader)
         1. Each mystical flower gives 2 petals if directly crafted into petals, but 4 if bone meal is used to make a Tall Mystical Flower. Shears are necessary to harvest these.
         1. If the right color flowers can't be found naturally, Floral Fertilizer is either 1 bone meal and 4 floral powder, or 1 bone meal and 2 vanilla red dye and 2 vanilla yellow dye. This produces 3-4 mystical flowers.
-    1. At least 6 logs and 5 smooth stone. *Much* more will be needed before long.
+    1. At least 12 logs and 5 smooth stone. *Much* more will be needed before long.
+    1. One gold ingot
 1. Once you have a pure daisy, begin making living wood and living rock until you can produce:
     1. Mana pool (5 living rock)
     1. Mana spreader (6 living wood, gold ingot, mystical petal)
-1. 
+
 
 <a name="roots"/>
 
