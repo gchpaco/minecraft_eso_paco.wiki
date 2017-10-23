@@ -98,5 +98,8 @@ Name(fuel): ingredients
 1. In parallel:
     1. At night while holding the resonating wand, puffs of light will emerge from the ground in some locations.  Underneath those buffs, close to bedrock, is a single rock crystal ore block, which may drop multiple crystals.  You need at least two ore blocks to really proceed, but more is better if they are convenient to find.
     1. Place the luminous crafting table down and open its GUI.  The meter at the bottom will fill partially—during the day, it will fill hardly at all.  Experiment a bit with other locations, but you don't have the tool to find the good locations yet.
-1. Make a sky wave resonator using the crystal you got from the previous step in the luminous crafting table.  If you can't make it because there isn't enough starlight, starlight will increase as the y level increases.
-1. Holding the sky wave resonator, look around at night for inky black/blue clouds near the ground.  They are somewhat uncommon, you may not have one near you.  These represent locations that will receive increased starlight.
+1. Either of these steps will improve the starlight.
+    * Make a sky wave resonator.
+        1. Make a sky wave resonator using the crystal you got from the previous step in the luminous crafting table.  If you can't make it because there isn't enough starlight, starlight will increase as the y level increases.
+        1. Holding the sky wave resonator, look around at night for inky black/blue clouds near the ground.  They are somewhat uncommon, you may not have one near you.  These represent locations that will receive increased starlight.
+    * Make spectral relays.  Spectral relays are relatively easy to make blocks that, in combination with a small multiblock structure and a plain lens, can be placed around the altar to increase the amount of starlight given.
