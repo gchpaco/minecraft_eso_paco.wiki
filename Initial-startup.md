@@ -111,7 +111,28 @@ Name(fuel): ingredients
 # Compact Machines
 
 
-Machine Size | Projector Size | Blocks | Iron
---- | --- | --- | ---
-3x3 | 9x9 | 98 | 249
+Recipe | Workspace Size | Blocks | Materials breakdown
+--- | --- | --- | --- 
+Personal Shrinking Device | 5x5x5 | 2 CMW | ~6 iron ingots
+Compact Machine Wall | 3x1x3 | 3x3 Block of Iron | 81 iron ingots
+Tiny (3x3x3) Compact Machine | 5x5x5 | 98 CMW | ~249 iron ingots
+Small (5x5x5) Compact Machine | 7x7x7 | 218 CMW | ~552 iron ingots
+Normal (7x7x7) Compact Machine | 9x9x9 | 386 CMW | ~978 iron ingots
+Large (9x9x9) Compact Machine | 11x11x11 | 602 CMW | ~1524 iron ingots
+Giant (11x11x11) Compact Machine | 11x11x11 | 486 CMW, 116 Gold |  ~1231 iron ingots
+Maximum (13x13x13) Compact Machine | 11x11x11 | 486 CMW, 116 Diamond | 
+
+Workspace Size | Projector Footprint
+1x1x1 * | 5x5x5
+3x3x3 | 9x9x9
+5x5x5 | 13x13x13
+7x7x7 | 17x17x17
+9x9x9 | 21x21x21
+11x11x11 | 25x25x25
+13x13x13 * | 28x28x28
+
+* There are no 1x1x1 or 13x13x13 Miniaturization Projector recipes at this time
+
+
+
  
