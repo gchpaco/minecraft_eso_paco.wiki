@@ -4,6 +4,7 @@ First steps with various mods with esoteric starting conditions.
 1. [Botania](#botania)
 1. [Roots](#roots)
 1. [Astral Sorcery](#astralsorcery)
+1. [Compact Machines](#compactmachines)
 
 
 <a name="botania"/>
@@ -103,3 +104,14 @@ Name(fuel): ingredients
         1. Make a sky wave resonator using the crystal you got from the previous step in the luminous crafting table.  If you can't make it because there isn't enough starlight, starlight will increase as the y level increases.
         1. Holding the sky wave resonator, look around at night for inky black/blue clouds near the ground.  They are somewhat uncommon, you may not have one near you.  These represent locations that will receive increased starlight.
     * Make spectral relays.  Spectral relays are relatively easy to make blocks that, in combination with a small multiblock structure and a plain lens, can be placed around the altar to increase the amount of starlight given.
+
+
+<a name="compactmachines"/>
+
+# Compact Machines
+
+
+Machine Size | Projector Size | Blocks | Iron
+--- | --- | --- | ---
+3x3 | 9x9 | 98 | 249
+ 
