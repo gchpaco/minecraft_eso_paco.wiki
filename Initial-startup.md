@@ -110,19 +110,56 @@ Name(fuel): ingredients
 
 # Compact Machines
 
+1. Start with a Personal Shrinking Device (2 ender pearls, iron ingot, glass pane, book).
+    * This is both a crucial tool for interacting with the machines, it's also an ersatz book. Don't mistake this for informative.
+1. Make a set of Miniaturization Projectors (2 diamonds, eye of ender, redstone torch, your PSD)
+    * This doesn't consume the PSD, fortunately.
+    * You get FOUR from this one crafting recipe, so you don't need to do it more than once unless you for some reason need multiple arrays.
+1. Clear out a MASSIVE FUCK SPACE for the miniaturization array.
+    * You can't get anything productive done in the mod without at minimum a 5x5x5 workspace, which means a 13x13x13 array.
+    * Strongly consider a bigger area. The maximum available recipe size requires a 25x25x25 array (although a 29x29x29 is possible)
+1. Assemble miniaturization array.
+    * It has pretty strong opinions about placement of the projectors, but it also gives you graphical guides for placement when you right click a projector.
+    * The projectors will complain if there's any blocks touching the outside edges of the workspace (aside from down). 
+    * You'll need to go up a bit for the larger arrays. While you're allowed to have a floor directly underneath the workspace, the projectors want to be centered relative the workspace faces.
+1. Make Compact Machine Walls.
+    1. Place a 3x3 of blocks of iron on the floor of the workspace.
+        * Positioning within the workspace doesn't actually matter as long as the blocks are aligned on the x/z plane, and there's no other blocks in the workspace
+    1. Toss in a piece of redstone dust to start the crafting process.
+        * You can't do more than one batch at once with a given array.
+        * Automation is presumably possible, but tedious at best.
+1. Make tunnels (recipe in JEI).
+    * You'll probably need a few of these per machine.
+    * The recipe makes two.
+configured for exterior facing.
+1. Actually make some compact machines.
+    1. The recipes are all hollow cubes. The table below includes the sizes and material costs.
+        * The two highest tiers replace the cube edges with alternate blocks; gold for Giant, diamond for Maximum.
+    1. Compact Machines are edited by using the PSD on one from the outside.
+    1. Once inside, you can shift-right click straight down with the PSD to set your entry point for future visits.
+        * DO NOT BUILD OVER YOUR ENTRY POINT
+        * The mod DOES NOT make any attempt to save you from this error
+    1. Place tunnels where needed to provide exterior connections to interior blocks.
+        * Tunnels appear to be universal connections. They transit fluid, items, and energy, and are bidirectional.
+        * You can have as many tunnels on the interior of a compact machine as you like, and each can be independently 
+    1. Build as desired.
+    1. Exit the compact machine by right-clicking any wall with the PSD.
 
-Recipe | Workspace Size | Blocks | Materials breakdown
---- | --- | --- | --- 
-Personal Shrinking Device | 5x5x5 | 2 CMW | ~6 iron ingots
-Compact Machine Wall | 3x1x3 | 3x3 Block of Iron | 81 iron ingots
-Tiny (3x3x3) Compact Machine | 5x5x5 | 98 CMW | ~249 iron ingots
-Small (5x5x5) Compact Machine | 7x7x7 | 218 CMW | ~552 iron ingots
-Normal (7x7x7) Compact Machine | 9x9x9 | 386 CMW | ~978 iron ingots
-Large (9x9x9) Compact Machine | 11x11x11 | 602 CMW | ~1524 iron ingots
-Giant (11x11x11) Compact Machine | 11x11x11 | 486 CMW, 116 Gold |  ~1231 iron ingots
-Maximum (13x13x13) Compact Machine | 11x11x11 | 486 CMW, 116 Diamond | 
+
+Recipe | Recipe Size | Blocks | Trigger Item | Materials breakdown
+--- | --- | --- | --- | ---
+Personal Shrinking Device | 1x2x1 | 2 CMW | Redstone Dust | ~6 iron ingots, 1 redstone dust
+Compact Machine Wall | 3x1x3 | 3x3 Block of Iron | Redstone Dust| 81 iron ingots, 1 redstone dust
+Tunnel | 3x2x3 | See JEI | Redstone dust | 1 CMW, 1 hopper, 9 redstone dust
+Tiny (3x3x3) Compact Machine | 5x5x5 | 98 CMW | Ender Pearl | ~249 iron ingots, 1 ender pearl
+Small (5x5x5) Compact Machine | 7x7x7 | 218 | Ender Pearl | CMW | ~552 iron ingots, 1 ender pearl
+Normal (7x7x7) Compact Machine | 9x9x9 | 386 CMW | Ender Pearl | ~978 iron ingots, 1 ender pearl
+Large (9x9x9) Compact Machine | 11x11x11 | 602 CMW | Ender Pearl | ~1524 iron ingots, 1 ender pearl
+Giant (11x11x11) Compact Machine | 11x11x11 | Ender Pearl | 486 CMW, 116 Gold | ~1231 iron ingots, 1044 gold ingots, 1 ender pearl
+Maximum (13x13x13) Compact Machine | 11x11x11 | Ender Pearl | 486 CMW, 116 Diamond | ~1231 iron ingots, 1044 diamonds, 1 ender pearl
 
 Workspace Size | Projector Footprint
+--- | ---
 1x1x1 * | 5x5x5
 3x3x3 | 9x9x9
 5x5x5 | 13x13x13
