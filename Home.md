@@ -120,6 +120,8 @@ Largely unmodified from vanilla.
 
 There are forestry bees, and like all forestry bees, they hate you.
 
+Relatively new from previous popular versions of minecraft, the End has 'cities' that are full of spite and treasure. Mostly spite. This is where you can get the 'elytra' item, something that bears a passing resemblance to a glider, but with bizarre mechanics, and taking up your chest slot for armor. (The [Colytra](#colytra) mod alters this.)
+
 <a name="tools"/>
 
 ## Combat and Resource Acquisition
@@ -128,12 +130,15 @@ There are forestry bees, and like all forestry bees, they hate you.
 
 The core source of our toolkits, *Tinkers' Construct* centers around modular tools whose behavior depends on the properties inherent to the materials used for each component. While they still have durability, they are not destroyed when broken, merely rendered non-functional until repaired.
 
-Thanks to *Plustic*, we benefit from a wide variety of mod materials that can be used to construct tools. It's important to refer to the Materials and You book for details.
+Thanks to *Plustic*, we benefit from a wide variety of mod materials that can be used to construct tools. It's important to refer to the Materials and You book for details on material traits, weapon/tool types, and modifiers.
 
 ### Botania
 ### Embers
 ### Evilcraft
 ### Forestry
+
+For resource collection, the primary tool Forestry provides is the scoop, which allows you to break hives without destroying the contents. There are other ways of doing this, but it's cheap.
+
 ### Immersive Engineering
 ### Redstone Arsenal
 ### Scannable
@@ -166,17 +171,26 @@ To remove a book from the Tome, select it, then hold shift while pressing the dr
 
 ### Backpacks
 
-This mod adds portable storage options.
+This mod adds portable storage options. They can be stored in other mods' storage objects, but not nested within themselves (despite what the online documentation says; that functionality has been disabled).
 
 ### Chest Transporter
 
+Reminiscent of the 'dolly' items in mods available on previous minecraft versions, chest transporters can be used to pick up chests, storage drawers, and other storage blocks. Unlike a dolly, they have finite durability and a limited number of uses based on the materials used in their crafting. Wooden tools can only be used for a single pick up/place cycle.
+
+While holding a chest transporter containing a container anywhere in your inventory, you suffer slowness and hunger debuffs. You'll want to put the containers down (or store the transporters in some other inventory) as quickly as possible.
+
+<a name="colytra"/>
 ### Colytra
+
+Vanilla minecraft added an item 
 
 ### Comforts
 
 ### Forestry
 
-A variety of special-purpose backpacks. These have lower storage capacity than the previous mod, but are cheaper, and easier to manage in some respects.
+A variety of special-purpose backpacks. These have lower storage capacity than the previous mod, but are cheaper, and easier to manage in some respects. Notable is the Apiarist Backpack, which only stores Forestry bees, but has an immense capacity.
+
+Forestry backpacks can be placed inside other storage objects (like Backpacks mod backpacks), but not each other.
 
 ### Morph-o-tool
 
@@ -191,9 +205,12 @@ Unlike the Akashic Tome, you can't manually select a tool in it: they are automa
 ### Rope Bridge
 ### Similsax Transtructors
 ### Spice of Life
+
+Spice of Life offers Lunch Bags and Lunch Boxes, specialized storage objects which only hold food. Notably, in addition to right-clicking to use as a container like other storage objects, you can shift-right-click these to put them in an 'open' stage, where they can be 'eaten' as if food. It will automatically consume the highest value food item in the container (taking into account diminishing returns).
+
 ### Thermal Expansion
 
-Satchels are similar to the Backpacks mod backpacks, but with much lower starting capacity. On the other hand, with sufficient investment, they can have extremely high maximum capacities. Achieving this requires a few tiers of material upgrades, as well as specialized enchanting. 
+Satchels are similar to the Backpacks mod backpacks, but with much lower starting capacity. On the other hand, with sufficient investment, they can have extremely high maximum capacities. Achieving this requires a few tiers of material upgrades, as well as specialized enchanting. Like other storage objects, they can be stored within different mods' storage objects, but not nested within themselves.
 
 ### Time HUD
 
