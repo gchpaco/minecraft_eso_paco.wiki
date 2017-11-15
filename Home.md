@@ -4,11 +4,15 @@ A modpack by esotericist and gchpaco primarily for private SMP use.
 
 This is a 'high diversity' pack, intended to provide a large number of possible paths to achieving goals, in both magic and tech flavorings. There's also a very heavy emphasis on aesthetic building options (as paco is prone to strange moods claiming a workshop and demanding chiseled blocks, chiseled blocks, custom doors, wiring, open terrain).
 
+The rest of this page discusses substantial deviations from vanilla minecraft that are pertinent to one not well versed in what to expect from modded minecraft.
+
+Vanilla features are not mentioned, nor are things that supplement things in a mostly vanilla-ish fashion (such as the various modded biomes that are mostly different from an aesthetic standpoint).
+
 ### Table of Contents
 
 1. [Overworld Generation](#worldgen)
-
-
+1. [Foreign Dimensions](#dimgen)
+1. [Combat and Resource Acquisition[(#tools)
 
 <a name="worldgen"/>
 
@@ -31,6 +35,8 @@ These buildings don't increase the amount of loot contained within, although the
 Between the *Recurrent Complex* mod and the *Ruins* mod, a wide variety of structures in various states of (dis)repair occur all over the world. These range from abandoned houses and barns to decaying castles, from dilapidated inns to floating towers made out of Nether materials. There are also environmental features, such as meteorite strikes filled with nether materials and lava, or large clusters of iron on the surface. These various locations can make certain materials that are hard to find or simply unavailable in the overworld (such as netherrack or soul sand, which normally are found only in the Nether) more accessible, but sometimes present their own hazards.
 
 *Quark*, among many many other things, adds some structures of its own, most obvious among them being the pirate ships that can be found in the oceans. While full of hostile pirates, they're also full of a moderate amount of gold, and no small quantity of fire charges and explosives.
+
+There are also a few 'underground biomes' added by Quark... most are interesting aesthetically, but not important for resources. The exception is the Crystal Caves, which is a plentiful source of materials otherwise only found in dungeon chests.
 
 ### Botania
 
@@ -79,3 +85,39 @@ The little bit of worldgen Embers has to offer isn't of significant note except 
 While not currently in the work-in-progress pack, one of the most significant for gameflow impact is *Ice and Fire*, which adds dragons to the overworld.
 
 This results in lairs, both on the surface and underground, containing both fire-breathing and ice-breathing dragons, and every last one of them is a murderous bastard with hundreds of hit points.
+
+### Tinkers' Construct
+
+While mostly a tools mod, *Tinkers' Construct* does add world generation in the form of slime islands floating in the sky. These islands are not only a good place to obtain slime blocks of the three types (green, blue, purple), they're also a place to find liquid versions of same, and Slimy Trees. When cut down, you obtain Slimy Saplings of one of the colors, which can be used as a renewable source of that type of slime. These saplings can **only** be placed on slimy dirt and slimy grass.
+
+<a name="dimgen"/>
+
+## Foreign Dimensions
+
+### The Twilight Forest
+
+Possibly the most expansive of our adventuring content, *the Twilight Forest* is a self-contained adventure dimension that has a fairly extensive progression system and an astonishing diversity of exploration environments and custom bosses. 
+
+The portal is a simple construction: a 2x2 pool of water surrounded by flowers, with a diamond tossed into the center. The far end of the portal is placed somewhere in the earliest tier biome, and you can return at any time in comparative safety, provided you haven't ventured somewhere more dangerous.
+
+The Twilight Forest is teeming with many kinds of wildlife, some unique enemies, and a great deal of enticing places that can turn out to be traps. Caution is advised, although the rewards are not insubstantial.
+
+### The Nether
+
+While part of vanilla minecraft, the nether has some subtle alterations from the various mods present. Like the overworld, there are forestry beehives, and they hate you.
+
+Blazes can spawn everywhere, not just in nether fortresses, and they hate you.
+
+Tinkers' Construct has lava versions of its slime islands, which spawns magma slimes, and they hate you.
+
+Quark adds Wraiths, a ghostly enemy that uses the sounds of various overworld critters, and they hate you. They also drop an item that, if used, causes untold numbers of various enemies to spawn around you, which all most especially hate you.
+
+### The End
+
+Largely unmodified from vanilla.
+
+There are forestry bees, and like all forestry bees, they hate you.
+
+<a name="tools"/>
+
+## Combat and Resource Acquisition
