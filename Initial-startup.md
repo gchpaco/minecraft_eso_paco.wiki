@@ -140,8 +140,8 @@ configured for exterior facing.
         * DO NOT BUILD OVER YOUR ENTRY POINT
         * The mod DOES NOT make any attempt to save you from this error
     1. Place tunnels where needed to provide exterior connections to interior blocks.
-        * Tunnels appear to be universal connections. They transit fluid, items, and energy, and are bidirectional.
-        * You can have as many tunnels on the interior of a compact machine as you like, and each can be independently 
+        * Tunnels appear to be universal connections. They transit fluid, items, and energy, and appear bidirectional.
+        * You can have at most 6 tunnels in one compact machine as no two tunnels can share an external face.
     1. Build as desired.
     1. Exit the compact machine by right-clicking any wall with the PSD.
 
