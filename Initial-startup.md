@@ -152,7 +152,7 @@ Personal Shrinking Device | 1x2x1 | 2 CMW | Redstone Dust | ~6 iron ingots, 1 re
 Compact Machine Wall | 3x1x3 | 3x3 Block of Iron | Redstone Dust| 81 iron ingots, 1 redstone dust
 Tunnel | 3x2x3 | See JEI | Redstone dust | 1 CMW, 1 hopper, 9 redstone dust
 Tiny (3x3x3) Compact Machine | 5x5x5 | 98 CMW | Ender Pearl | ~249 iron ingots, 1 ender pearl
-Small (5x5x5) Compact Machine | 7x7x7 | 218 | Ender Pearl | CMW | ~552 iron ingots, 1 ender pearl
+Small (5x5x5) Compact Machine | 7x7x7 | 218 CMW | Ender Pearl |  ~552 iron ingots, 1 ender pearl
 Normal (7x7x7) Compact Machine | 9x9x9 | 386 CMW | Ender Pearl | ~978 iron ingots, 1 ender pearl
 Large (9x9x9) Compact Machine | 11x11x11 | 602 CMW | Ender Pearl | ~1524 iron ingots, 1 ender pearl
 Giant (11x11x11) Compact Machine | 11x11x11 | Ender Pearl | 486 CMW, 116 Gold | ~1231 iron ingots, 1044 gold ingots, 1 ender pearl
