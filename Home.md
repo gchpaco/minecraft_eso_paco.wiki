@@ -12,7 +12,9 @@ Vanilla features are not mentioned, nor are things that supplement things in a m
 
 1. [Overworld Generation](#worldgen)
 1. [Foreign Dimensions](#dimgen)
-1. [Combat and Resource Acquisition[(#tools)
+1. [Combat and Resource Acquisition](#tools)
+1. [Baubles](#baubles)
+1. [Miscellaneous Equipment](#miscgear)
 
 <a name="worldgen"/>
 
@@ -121,3 +123,84 @@ There are forestry bees, and like all forestry bees, they hate you.
 <a name="tools"/>
 
 ## Combat and Resource Acquisition
+
+### Tinkers' Construct
+
+The core source of our toolkits, *Tinkers' Construct* centers around modular tools whose behavior depends on the properties inherent to the materials used for each component. While they still have durability, they are not destroyed when broken, merely rendered non-functional until repaired.
+
+Thanks to *Plustic*, we benefit from a wide variety of mod materials that can be used to construct tools. It's important to refer to the Materials and You book for details.
+
+### Botania
+### Embers
+### Evilcraft
+### Forestry
+### Immersive Engineering
+### Redstone Arsenal
+### Scannable
+### Spartan Shields
+### Spartan Weaponry
+### Thermal Expansion
+
+<a name="baubles"/>
+
+## Baubles
+
+While not offering any items directly, the Baubles mod deserves special mention because it offers an additional set of seven equippable slots: amulet, belt, head, body, charm, and two ring slots.
+
+You can't put just any random item in those slots, but many of the mods we have provide baubles of some degree of usefulness.
+
+### Actually Additions
+### Botania
+### Evilcraft
+
+
+<a name="miscgear"/>
+
+## Miscellaneous Equipment
+
+### Akashic Tome
+
+This mod only adds one item, and its only purpose is to store all the books. Literally all of them. You add a book to the Tome by crafting the tome and the new book together, getting a version of the Tome with that book integrated. Right-clicking the Tome lets you pick which book you want it to become... Then punching the air with that book in hand reverts it back to its Akashic Tome state.
+
+To remove a book from the Tome, select it, then hold shift while pressing the drop key (default Q)
+
+### Backpacks
+
+This mod adds portable storage options.
+
+### Chest Transporter
+
+### Colytra
+
+### Comforts
+
+### Forestry
+
+A variety of special-purpose backpacks. These have lower storage capacity than the previous mod, but are cheaper, and easier to manage in some respects.
+
+### Morph-o-tool
+
+Much like the Akashic Tome, the Morph-o-tool is intended to hold various mod-block manipulation tools. Wrenches and the like; for the most part, these aren't terribly useful to the non-builder, but exceptions may arise.
+
+Unlike the Akashic Tome, you can't manually select a tool in it: they are automatically selected while looking at a mod block -- provided you have the correct tool installed.
+
+### Nature's Compass
+### Not Enough Wands
+### Open Glider
+### Reliquary
+### Rope Bridge
+### Similsax Transtructors
+### Spice of Life
+### Thermal Expansion
+
+Satchels are similar to the Backpacks mod backpacks, but with much lower starting capacity. On the other hand, with sufficient investment, they can have extremely high maximum capacities. Achieving this requires a few tiers of material upgrades, as well as specialized enchanting. 
+
+### Time HUD
+
+If a vanilla clock is present anywhere within your main inventory (not in a container), a hud element becomes visible showing the current time and date.
+
+### Tool Belt
+
+This specialty container only holds a limited number of a limited selection of items: to start with, it has two slots, and can only hold items which cannot be stacked, such as weapons or tools. But you can configure a hotkey to open a radial menu which allows you to place your current hotbar item into an empty slot in the tool belt, pull an item from the tool belt to your current hotbar slot if it's empty, or swap the two items.
+
+It can be upgraded to allow as many as 9 items in it, and the tool belt can be optionally equipped in the Belt baubles slot to free up a main inventory space.
