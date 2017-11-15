@@ -6,7 +6,7 @@
 
 <a name="overview"/>
 
-### Overview
+## Overview
 
 A modpack by esotericist and gchpaco primarily for private SMP use.
 
