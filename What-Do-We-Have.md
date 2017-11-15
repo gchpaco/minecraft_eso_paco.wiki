@@ -67,6 +67,10 @@
 
 Here 'farm' is understood to mean 'conventional crops'.  Specialized crops like IE hemp, pumpkins, melons, cacti, sugar cane all have specialized solutions as well.
 
+1. Powered Thingies
+    * The 'Crop Farm' and 'Farmer Machine' cover a fair cross-section of growables.
+    * Crop Farm handles all standard crops (plant crop on vanilla farmland, wait, break crop), with very few exceptions (rustic herbs, for instance).
+    * Farmer Machine with Bushmaster upgrade can handle many bush-type objects, including rustic crop stake plants.
 1. Botania
     * There are a number of Botania builds readily available for making dispensers + drum of the wild into a crop farm.  They're inconvenient in a number of ways, and have an unavoidable tendency to break crops not yet fully grown, but they will work.  [Riskable has the standard one, video only.](https://www.youtube.com/watch?v=XiS1bDtiLqM)
 1. Actually Additions
@@ -87,6 +91,8 @@ Here 'farm' is understood to mean 'conventional crops'.  Specialized crops like 
 
 Lumber here being a tree farm.  Many simple tree farms have serious issues because of some mod, probably reccomplex, that periodically causes vanilla saplings to grow in strange, attractive, extremely irritating to harvest forms.
 
+1. Powered Thingies
+    * Tree Farm behaves much like the Manufacturing Reloaded equivalent in previous minecraft versions, and is impressively robust, handling most trees in our pack. Its weakness is any tree with diagonal connections (such as vanilla acacia), but few mechanisms reliably get all such trees.
 1. Botania
     * The standard Botania birch farm can be adapted for olive trees.  Not the best farm in the world, but it will work reasonably well.
 1. Forestry Multifarms
@@ -115,3 +121,5 @@ Lumber here being a tree farm.  Many simple tree farms have serious issues becau
     * Crude Oil -> Lubricant/Diesel/Gasoline
 1. Advanced Generators
     * Solid Fuel -> Syngas
+1. Custom to pack
+    * AdvGen Syngas -> IP Diesel (as a compatibility compromise, to let 'syngas' work in TE dynamos)
