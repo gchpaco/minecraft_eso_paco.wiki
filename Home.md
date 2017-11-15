@@ -26,9 +26,11 @@ In addition to these, the city provides a further hazard by way of *Lost Souls*,
 
 These buildings don't increase the amount of loot contained within, although the enemies do have a chance of dropping heavily enchanted equipment (in typically poor condition).
 
-### Recurrent Complex and Ruins
+### Recurrent Complex, Ruins and Quark
 
 Between the *Recurrent Complex* mod and the *Ruins* mod, a wide variety of structures in various states of (dis)repair occur all over the world. These range from abandoned houses and barns to decaying castles, from dilapidated inns to floating towers made out of Nether materials. There are also environmental features, such as meteorite strikes filled with nether materials and lava, or large clusters of iron on the surface. These various locations can make certain materials that are hard to find or simply unavailable in the overworld (such as netherrack or soul sand, which normally are found only in the Nether) more accessible, but sometimes present their own hazards.
+
+*Quark*, among many many other things, adds some structures of its own, most obvious among them being the pirate ships that can be found in the oceans. While full of hostile pirates, they're also full of a moderate amount of gold, and no small quantity of fire charges and explosives.
 
 ### Botania
 
@@ -52,7 +54,7 @@ Waystones can also be constructed and placed by builders, further extending the 
 
 While the two mods have **extensive** scopes beyond this, *Forestry* and *Rustic* both provide a variety of vegetation (trees) and other resources (bees, a different flavor for each mod) that can be useful to the industrious builder.
 
-Remember to use a scoop for forestry hives, and you might want an apiarist backpack!
+Remember to use a scoop for forestry hives, and you might want an apiarist backpack! Also, bees don't take kindly to either invasion of their territory or damage to their home, and will likely attack you when you encroach. The aggressiveness varies from species to species, but all can be calmed using a Smoker from Forestry. Alternately, there are protective outfits and ranged harvesting methods that can keep you safe.
 
 ### Bedrock Ores
 
@@ -64,3 +66,16 @@ In dark places underground -- such as caves and the subway system -- odd plants 
 
 There are also Forgotten Shrines that can spawn on the surface, which contain a Random Shrub. The berries from these bushes can be used to obtain random ores, or they can be used to craft loot bags which contain things normally found in dungeon chests, which makes them very valuable to anyone in a position to harvest from them regularly.
 
+### Roots
+
+The *Roots* mod is another plant-themed magic mod, with fewer infrastructure elements than Botania. It has a few worldgen structures, but the most notable is the Fairy Shrine: a circular pool ringed with birch and oak trees. At night, fairies spawn, although the uses for these are somewhat mysterious.
+
+### Embers
+
+The little bit of worldgen Embers has to offer isn't of significant note except as possible cosmetic materials to a builder, but Ancient Golems do spawn occasionally, which are a meaningful hazard to the novice adventurer. They have more health than is typical outside of mini-bosses or haunted buildings, and a reasonably hard hitting (if slow) ranged attack in the form of a fireball.
+
+### Ice and Fire
+
+While not currently in the work-in-progress pack, one of the most significant for gameflow impact is *Ice and Fire*, which adds dragons to the overworld.
+
+This results in lairs, both on the surface and underground, containing both fire-breathing and ice-breathing dragons, and every last one of them is a murderous bastard with hundreds of hit points.
