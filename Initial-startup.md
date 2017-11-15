@@ -131,7 +131,6 @@ Name(fuel): ingredients
 1. Make tunnels (recipe in JEI).
     * You'll probably need a few of these per machine.
     * The recipe makes two.
-configured for exterior facing.
 1. Actually make some compact machines.
     1. The recipes are all hollow cubes. The table below includes the sizes and material costs.
         * The two highest tiers replace the cube edges with alternate blocks; gold for Giant, diamond for Maximum.
