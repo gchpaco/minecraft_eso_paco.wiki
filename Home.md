@@ -114,6 +114,8 @@ Tinkers' Construct has lava versions of its slime islands, which spawns magma sl
 
 Quark adds Wraiths, a ghostly enemy that uses the sounds of various overworld critters, and they hate you. They also drop an item that, if used, causes untold numbers of various enemies to spawn around you, which all most especially hate you.
 
+Evilcraft, among other things, adds Nether Fish to the nether, which are very similar to vanilla silverfish. The primary difference is that they reside in netherrack instead of cobblestone. They, rarely, can even turn up in the overworld wherever netherrack happens to occur.
+
 ### The End
 
 Largely unmodified from vanilla.
