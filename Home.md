@@ -155,7 +155,14 @@ While not offering any items directly, the Baubles mod deserves special mention 
 You can't put just any random item in those slots, but many of the mods we have provide baubles of some degree of usefulness.
 
 ### Actually Additions
+
+
+
 ### Botania
+
+The vast majority of the most useful baubles in the pack are from Botania.
+
+
 ### Evilcraft
 
 
@@ -180,11 +187,20 @@ Reminiscent of the 'dolly' items in mods available on previous minecraft version
 While holding a chest transporter containing a container anywhere in your inventory, you suffer slowness and hunger debuffs. You'll want to put the containers down (or store the transporters in some other inventory) as quickly as possible.
 
 <a name="colytra"/>
+
 ### Colytra
 
-Vanilla minecraft added an item 
+Vanilla minecraft added an item called the elytra that resembles a glider. Its primary issue is that it wants to take up your chest armor slot, reducing your survivability even while it increases your movement options.
+
+The colytra mod allows you to 'fuse' an elytra with a chestplate, creating a wearable item with the benefits of both items.
+
+Alternately, you can convert an elytra into a bauble version that can go into the body slot.
 
 ### Comforts
+
+Given the hazards of night time while adventuring, it's important to have access to a sleeping bag. This mod provides such.
+
+It also happens to provide a hammock for sleeping through the day, but that isn't portable.
 
 ### Forestry
 
