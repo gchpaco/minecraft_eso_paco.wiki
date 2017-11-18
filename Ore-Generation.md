@@ -1,9 +1,9 @@
 ## Bedrock Ores
 
-Wmin/Wmax: square diameter of the deposit. 2-4 if unspecified.
-Cmin/Cmax: number of actual blocks. 5-10 if unspecified.
-Ymin/Ymax: yield of entire deposit, spread amongst generated bloocks. 100-125 if unspecified.
-Weight: likelihood of ore versus other ores. higher is more. 10 if unspecified. Since few specify, this will be mentioned in the Notes.
+* Wmin/Wmax: square diameter of the deposit. 2-4 if unspecified.
+* Cmin/Cmax: number of actual blocks. 5-10 if unspecified.
+* Ymin/Ymax: yield of entire deposit, spread amongst generated bloocks. 100-125 if unspecified.
+* Weight: likelihood of ore versus other ores. higher is more. 10 if unspecified. Since few specify, this will be mentioned in the Notes.
 
 ### Overworld
 
