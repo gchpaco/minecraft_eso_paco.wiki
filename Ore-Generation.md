@@ -4,7 +4,7 @@
 
 
 Ore | Wmin | Wmax | Cmin | Cmax | Ymin | Ymax | Notes
---- | --- | --- | --- | --- | --- | ---
+--- | --- | --- | --- | --- | --- | --- | ---
 Coal | 5 | 7 | 12 | 20 | 340 | 425 | Disabled by default
 Iron | 4 | 6 | 10 | 16 | 180 | 225 |
 Gold | 3 | 5 | 8 | 12 | 18 | 22 |
@@ -27,7 +27,7 @@ Redstone Fluid | 3 | 6 | 8 | 12 | 100 | 150 | Weight 3, cooldown * 5
 ### Nether
 
 Ore | Wmin | Wmax | Cmin | Cmax | Ymin | Ymax | Notes
---- | --- | --- | --- | --- | --- | ---
+--- | --- | --- | --- | --- | --- | --- | ---
 Quartz | 2 | 5 | 8 | 10 | 224 | 280 |
 Glowstone | 5 | 8 | 10 | 14 | 210 | 262 |
 Cobalt | 4 | 5 | 4 | 7 | 20 | 25 | Weight 5
