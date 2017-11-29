@@ -103,7 +103,7 @@ Name(fuel): ingredients
     * Make a sky wave resonator.
         1. Make a sky wave resonator using the crystal you got from the previous step in the luminous crafting table.  If you can't make it because there isn't enough starlight, starlight will increase as the y level increases.
         1. Holding the sky wave resonator, look around at night for inky black/blue clouds near the ground.  They are somewhat uncommon, you may not have one near you.  These represent locations that will receive increased starlight.
-    * Make spectral relays.  Spectral relays are relatively easy to make blocks that, in combination with a small multiblock structure and a plain lens, can be placed around the altar to increase the amount of starlight given.
+    * Make spectral relays.  Spectral relays are relatively easy to make blocks that, in combination with a small multiblock structure and a plain lens, can be placed around the altar to increase the amount of starlight given.  Three was enough for me to bootstrap an altar to t3 and make a collector crystal, which is then enough to make anything in the mod.
 
 
 <a name="compactmachines"/>
