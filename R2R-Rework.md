@@ -2,12 +2,7 @@
 # Table of Contents
 
 1.  [Refugee to Regent (esopaco edition)](#org567e58f)
-    1.  [todo](#org62024a2)
-        - [] [use "food resource" and "housing resource"](#orge16b16b)
-        - [] [storage warehouse (when and how big)](#org533b2a3)
-        - [] [communal dining room / kitchen](#orgbcffbb4)
-        - [] [Apiarist](#orge126115)
-        - [] [Sharing housing requires next tier up (exception: experts, who don't have a next tier)](#org35a689f)
+    1.  [todo](#org62024a2
     2.  [Always available](#org331ac2e)
     3.  [Ground rules](#org0a19d6a)
         1.  [Luxuries](#org5719e1c)
@@ -49,30 +44,12 @@
 
 ## todo
 
-
-<a id="orge16b16b"></a>
-
-### WAITING use "food resource" and "housing resource"
-
-
-<a id="org533b2a3"></a>
-
-### WAITING storage warehouse (when and how big)
-
-
-<a id="orgbcffbb4"></a>
-
-### WAITING communal dining room / kitchen
-
-
-<a id="orge126115"></a>
-
-### WAITING Apiarist
-
-
-<a id="org35a689f"></a>
-
-### WAITING Sharing housing requires next tier up (exception: experts, who don't have a next tier)
+- [] use "food resource" and "housing resource"
+- [] storage warehouse (when and how big)
+- [] zoning as solution to food woes (farmhouse only houses farmers, but required support is less)
+- [] communal dining room / kitchen
+- [] Apiarist
+- [] Sharing housing requires next tier up (exception: experts, who don't have a next tier)
 
 
 <a id="org331ac2e"></a>
