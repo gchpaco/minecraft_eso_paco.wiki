@@ -2,7 +2,7 @@
 # Table of Contents
 
 1.  [Refugee to Regent (esopaco edition)](#org567e58f)
-    1.  [todo](#org62024a2
+    1.  [todo](#org62024a2)
     2.  [Always available](#org331ac2e)
     3.  [Ground rules](#org0a19d6a)
         1.  [Luxuries](#org5719e1c)
