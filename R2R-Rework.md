@@ -51,6 +51,7 @@
 - [] Apiarist
 - [] Sharing housing requires next tier up (exception: experts, who don't have a next tier)
 - [] Upgrading tools / farmland for better returns
+- [] Food count -> food saturation value
 
 
 <a id="org331ac2e"></a>
