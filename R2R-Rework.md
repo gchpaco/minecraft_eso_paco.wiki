@@ -42,6 +42,13 @@
 
 <a id="org62024a2"></a>
 
+## current failings:
+### advanced -> expert is too big a gap right now
+### discourages splashing several mods
+### hard to get started in several mods
+### insufficient feedback in some ways
+### current build encourages dorm housing, which is good and bad at the same time
+
 ## todo
 
 - [] use "food resource" and "housing resource"
